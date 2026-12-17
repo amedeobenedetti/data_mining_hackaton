@@ -1,0 +1,6 @@
+.venv/
+data/
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+submission.csv
